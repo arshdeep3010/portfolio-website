@@ -27,7 +27,7 @@ import { site, experience, education, publication, certifications } from '../dat
     </article>
     <article>
       <p class="k">Certifications</p>
-      <ul class="plain">{certifications.map((c) => <li>{c}</li>)}</ul>
+      <ul class="plain">{certifications.map((c) => <li>{c.href ? <a href={c.href} target="_blank" rel="noopener">{c.name} <span aria-hidden="true">↗</span></a> : c.name}</li>)}</ul>
     </article>
   </div>
 </section>
@@ -43,5 +43,7 @@ import { site, experience, education, publication, certifications } from '../dat
   .sub { margin: 0; color: var(--mu); font-size: 14.5px; }
   ul { margin: 8px 0 0; padding-left: 18px; color: var(--mu); display: grid; gap: 4px; }
   ul.plain { list-style: none; padding: 0; margin-top: 4px; color: var(--tx); }
+  ul.plain a { text-decoration: none; }
+  ul.plain a:hover { color: var(--g1); }
   @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
 </style>

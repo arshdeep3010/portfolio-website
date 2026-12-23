@@ -77,11 +77,12 @@ export const publication = {
   href: 'https://ieeexplore.ieee.org/document/10918528',
 };
 
+// href is the public verification page. Leave it empty to show the name without a link.
 export const certifications = [
-  'Claude Certified Architect',
-  'Claude Certified Developer Foundations',
-  'Microsoft Agentic AI Business Solutions Architect (AB-100)',
-  'Microsoft Developing AI Apps and Agents on Azure (AI-103)',
-  'GitHub Copilot (GH-300)',
-  'Exam passed: Designing Microsoft Azure Infrastructure Solutions (AZ-305)',
+  { name: 'Claude Certified Architect', href: 'https://www.credly.com/badges/fc926b3b-e202-4164-a50a-7aed20e66704' },
+  { name: 'Claude Certified Developer Foundations', href: 'https://www.credly.com/badges/8b69d397-578b-42ea-942b-03aa0a6f4a5e' },
+  { name: 'Microsoft Agentic AI Business Solutions Architect (AB-100)', href: 'https://learn.microsoft.com/en-us/users/arshdeepsingh-4393/credentials/c0311920c3beb30b' },
+  { name: 'Microsoft Developing AI Apps and Agents on Azure (AI-103)', href: 'https://learn.microsoft.com/en-us/users/arshdeepsingh-4393/credentials/ed363f141095971' },
+  { name: 'GitHub Copilot (GH-300)', href: 'https://learn.microsoft.com/en-us/users/arshdeepsingh-4393/credentials/d7f0f350af93cd3' },
+  { name: 'Exam passed: Designing Microsoft Azure Infrastructure Solutions (AZ-305)', href: '' },
 ];
