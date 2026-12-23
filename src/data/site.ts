@@ -77,4 +77,11 @@ export const publication = {
   href: 'https://ieeexplore.ieee.org/document/10918528',
 };
 
-export const certifications = ['Claude Certified Architect', 'Claude Certified Developer Foundations','Certified Ethical Hacker (CEHV12)'];
+export const certifications = [
+  'Claude Certified Architect',
+  'Claude Certified Developer Foundations',
+  'Microsoft Agentic AI Business Solutions Architect (AB-100)',
+  'Microsoft Developing AI Apps and Agents on Azure (AI-103)',
+  'GitHub Copilot (GH-300)',
+  'Exam passed: Designing Microsoft Azure Infrastructure Solutions (AZ-305)',
+];
